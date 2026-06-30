@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VRE LABZ – Innovating the Future</title>
+  <meta name="description" content="VRE LABZ delivers cutting-edge VR, AR and digital solutions. Explore our projects, services and innovations."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=3"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <img src="img/logo.jpg" alt="VRE LABZ Logo" class="logo-img"/>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="solutions.html">Solutions</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get Started</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <canvas id="hero-canvas"></canvas>
+  <div class="container hero-container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Next-Gen Tech Lab
+      </div>
+      <h1 class="hero-title">
+        We Build the<br/>
+        <span class="gradient-text">Future of Digital</span><br/>
+        Experiences
+      </h1>
+      <p class="hero-desc">
+        VRE LABZ is a full-spectrum innovation lab crafting immersive VR/AR experiences,
+        intelligent software, and groundbreaking digital solutions that push boundaries.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">Explore Projects <span>→</span></a>
+        <a href="#solutions" class="btn-outline">Our Solutions</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">30+</span><span class="stat-label">Clients</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Years XP</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="floating-card fc-1">
+        <div class="fc-icon">💻</div>
+        <div>ERP Systems</div>
+      </div>
+      <div class="floating-card fc-2">
+        <div class="fc-icon">📄</div>
+        <div>EDMS Cloud</div>
+      </div>
+      <div class="floating-card fc-3">
+        <div class="fc-icon">⚡</div>
+        <div>Custom Tech</div>
+      </div>
+      
+      <!-- 3D Rotating Globe -->
+      <div class="globe-sphere">
+        <div class="globe-core"></div>
+        <div class="globe-line lon-1"></div>
+        <div class="globe-line lon-2"></div>
+        <div class="globe-line lon-3"></div>
+        <div class="globe-line lon-4"></div>
+        <div class="globe-line lon-5"></div>
+        <div class="globe-line lon-6"></div>
+        <div class="globe-line lat-1"></div>
+        <div class="globe-line lat-2"></div>
+        <div class="globe-line lat-3"></div>
+        <div class="globe-line lat-4"></div>
+        <div class="globe-line lat-5"></div>
+      </div>
+
+      <div class="hero-ring"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>ERP Systems</span><span class="dot">◆</span>
+    <span>EDMS Cloud</span><span class="dot">◆</span>
+    <span>CRM Solutions</span><span class="dot">◆</span>
+    <span>POS Billing</span><span class="dot">◆</span>
+    <span>Web Development</span><span class="dot">◆</span>
+    <span>E-Commerce</span><span class="dot">◆</span>
+    <span>Robotics &amp; IoT</span><span class="dot">◆</span>
+    <span>SEO Services</span><span class="dot">◆</span>
+    <span>ERP Systems</span><span class="dot">◆</span>
+    <span>EDMS Cloud</span><span class="dot">◆</span>
+    <span>CRM Solutions</span><span class="dot">◆</span>
+    <span>POS Billing</span><span class="dot">◆</span>
+    <span>Web Development</span><span class="dot">◆</span>
+    <span>E-Commerce</span><span class="dot">◆</span>
+    <span>Robotics &amp; IoT</span><span class="dot">◆</span>
+    <span>SEO Services</span><span class="dot">◆</span>
+  </div>
+</div>
+
+<!-- ===== SOLUTIONS PREVIEW (home) ===== -->
+<section class="section" id="solutions">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">What We Do</div>
+      <h2>Our <span class="gradient-text">Solutions</span></h2>
+      <p>We deliver comprehensive digital solutions tailored for tomorrow's challenges.</p>
+    </div>
+
+    <!-- 8-card premium carousel -->
+    <div class="sc-outer" style="position: relative; margin-top: 2.5rem;">
+      <div class="sc-viewport">
+        <div class="sc-track" id="sc-track">
+
+          <div class="sc-card">
+            <div class="sc-icon">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <h3>Electronic Document Management</h3>
+            <p>Digitalization of document management. Streamline your workflow with intelligent EDMS solutions that eliminate paperwork.</p>
+            <div class="sc-tags"><span>EDMS</span><span>Cloud</span><span>Automation</span></div>
+            <a href="#contact" class="sc-link" data-sol="edms">Learn More <span class="sc-arr">→</span></a>
+          </div>
+
+          <div class="sc-card">
+            <div class="sc-icon">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>School Management</h3>
+            <p>Efficient school management and collaboration. A complete solution for student, staff, and academic administration.</p>
+            <div class="sc-tags"><span>Education</span><span>ERP</span><span>Mobile</span></div>
+            <a href="#contact" class="sc-link" data-sol="school">Learn More <span class="sc-arr">→</span></a>
+          </div>
+
+          <div class="sc-card">
+            <div class="sc-icon">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Enterprise Resource Planning</h3>
+            <p>Comprehensive ERP software for core operations. Power, innovation, and flexibility for small to medium-sized businesses.</p>
+            <div class="sc-tags"><span>ERP</span><span>Finance</span><span>Inventory</span></div>
+            <a href="#contact" class="sc-link" data-sol="erp">Learn More <span class="sc-arr">→</span></a>
+          </div>
+
+          <div class="sc-card">
+            <div class="sc-icon">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3>CRM Solutions</h3>
+            <p>Seamless Customer Relationship Management. Unlock the potential of customer relationships with powerful CRM solutions.</p>
+            <div class="sc-tags"><span>CRM</span><span>Sales</span><span>Analytics</span></div>
+            <a href="#contact" class="sc-link" data-sol="crm">Learn More <span class="sc-arr">→</span></a>
+          </div>
+
+          <div class="sc-card">
+            <div class="sc-icon">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            </div>
+            <h3>Point of Sales System</h3>
+            <p>Streamlined POS for efficient sales operations. Simple billing software designed for start-up and retail businesses.</p>
+            <div class="sc-tags"><span>POS</span><span>Retail</span><span>Billing</span></div>
+            <a href="#contact" class="sc-link" data-sol="pos">Learn More <span class="sc-arr">→</span></a>
+          </div>
+
+          <div class="sc-card">
+            <div class="sc-icon">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Web Design &amp; Development</h3>
+            <p>Your website, your voice: Credibility, Results, Growth. Websites that make visitors feel they've found the perfect destination.</p>
+            <div class="sc-tags"><span>HTML</span><span>WordPress</span><span>React</span></div>
+            <a href="#contact" class="sc-link" data-sol="webdesign">Learn More <span class="sc-arr">→</span></a>
+          </div>
+
+          <div class="sc-card">
+            <div class="sc-icon">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+            </div>
+            <h3>E-Commerce Development</h3>
+            <p>Secure, Affordable, Efficient E-commerce Solutions. Help brands and start-ups achieve continued online success.</p>
+            <div class="sc-tags"><span>WooCommerce</span><span>Shopify</span><span>API</span></div>
+            <a href="#contact" class="sc-link" data-sol="ecommerce">Learn More <span class="sc-arr">→</span></a>
+          </div>
+
+          <div class="sc-card">
+            <div class="sc-icon">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M12 11V3"/><circle cx="12" cy="3" r="1"/><path d="M7 14h.01M17 14h.01M7 18h10"/></svg>
+            </div>
+            <h3>Robotics &amp; Automation</h3>
+            <p>Advancing Robotics and Tech Innovation. Pioneering robotics solutions that automate processes and redefine industries.</p>
+            <div class="sc-tags"><span>Robotics</span><span>IoT</span><span>Automation</span></div>
+            <a href="#contact" class="sc-link" data-sol="robotics">Learn More <span class="sc-arr">→</span></a>
+          </div>
+
+        </div><!-- sc-track -->
+      </div><!-- sc-viewport -->
+
+      <!-- Prev / Next arrows -->
+      <button class="sc-nav sc-prev" id="sc-prev" aria-label="Previous">&#8592;</button>
+      <button class="sc-nav sc-next" id="sc-next" aria-label="Next">&#8594;</button>
+    </div><!-- sc-outer -->
+
+    <!-- Dot pagination -->
+    <div class="sc-dots" id="sc-dots"></div>
+
+    <div style="text-align: center; margin-top: 3.5rem;">
+      <a href="solutions.html" class="btn-primary">View All Solutions <span>→</span></a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section section-dark" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Our Work</div>
+      <h2>Featured <span class="gradient-text">Projects</span></h2>
+      <p>Real-world innovations built with passion, precision and purpose.</p>
+    </div>
+    <div class="proj-filters">
+      <button class="proj-filter active" data-filter="all">All</button>
+      <button class="proj-filter" data-filter="vr">VR/AR</button>
+      <button class="proj-filter" data-filter="web">Web</button>
+      <button class="proj-filter" data-filter="ai">AI</button>
+      <button class="proj-filter" data-filter="mobile">Mobile</button>
+    </div>
+    <div class="projects-grid" id="projects-grid">
+      <div class="proj-card" data-category="vr">
+        <div class="proj-img" style="--bg:linear-gradient(135deg,#4F46E5,#7C3AED)">
+          <div class="proj-img-inner">🥽</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn">View Project ↗</a>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-tags"><span class="proj-tag vr">VR/AR</span></div>
+          <h3>VR Training Simulator</h3>
+          <p>Full-scale virtual training environment for industrial safety with real-time physics and haptic feedback.</p>
+        </div>
+      </div>
+      <div class="proj-card featured" data-category="web">
+        <div class="proj-img" style="--bg:linear-gradient(135deg,#06B6D4,#4F46E5)">
+          <div class="proj-img-inner">🌐</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn">View Project ↗</a>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-tags"><span class="proj-tag web">Web</span><span class="proj-tag featured-tag">Featured</span></div>
+          <h3>E-Commerce Platform</h3>
+          <p>High-performance online marketplace with AI-powered product recommendations and real-time inventory management.</p>
+        </div>
+      </div>
+      <div class="proj-card" data-category="ai">
+        <div class="proj-img" style="--bg:linear-gradient(135deg,#F59E0B,#EF4444)">
+          <div class="proj-img-inner">🤖</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn">View Project ↗</a>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-tags"><span class="proj-tag ai">AI</span></div>
+          <h3>Intelligent Chatbot Engine</h3>
+          <p>Multi-language AI assistant with NLP capabilities, deployed across web and mobile platforms for customer support.</p>
+        </div>
+      </div>
+      <div class="proj-card" data-category="mobile">
+        <div class="proj-img" style="--bg:linear-gradient(135deg,#10B981,#06B6D4)">
+          <div class="proj-img-inner">📱</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn">View Project ↗</a>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-tags"><span class="proj-tag mobile">Mobile</span></div>
+          <h3>HealthTrack App</h3>
+          <p>Cross-platform health monitoring app integrating wearable device data with predictive AI health insights.</p>
+        </div>
+      </div>
+      <div class="proj-card" data-category="vr">
+        <div class="proj-img" style="--bg:linear-gradient(135deg,#8B5CF6,#EC4899)">
+          <div class="proj-img-inner">🎮</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn">View Project ↗</a>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-tags"><span class="proj-tag vr">VR/AR</span></div>
+          <h3>AR Navigation System</h3>
+          <p>Augmented reality indoor navigation and wayfinding for large commercial spaces and smart buildings.</p>
+        </div>
+      </div>
+      <div class="proj-card" data-category="web">
+        <div class="proj-img" style="--bg:linear-gradient(135deg,#F97316,#F59E0B)">
+          <div class="proj-img-inner">📊</div>
+          <div class="proj-overlay">
+            <a href="#" class="proj-link-btn">View Project ↗</a>
+          </div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-tags"><span class="proj-tag web">Web</span></div>
+          <h3>Analytics Dashboard</h3>
+          <p>Real-time data visualization platform with customizable charts, KPI tracking and automated reporting.</p>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:3rem;">
+      <a href="projects.html" class="btn-primary">View All Projects <span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="section-tag">Who We Are</div>
+        <h2>A Lab Built for<br/><span class="gradient-text">Bold Ideas</span></h2>
+        <p class="about-desc">VRE LABZ is a team of passionate engineers, designers and innovators committed to building the next generation of digital experiences. From concept to deployment, we handle it all.</p>
+        <div class="about-features">
+          <div class="about-feat"><span class="feat-check">✓</span> Research-driven development</div>
+          <div class="about-feat"><span class="feat-check">✓</span> Agile delivery methodology</div>
+          <div class="about-feat"><span class="feat-check">✓</span> 24/7 dedicated support</div>
+          <div class="about-feat"><span class="feat-check">✓</span> Transparent collaboration</div>
+        </div>
+        <a href="#contact" class="btn-primary" style="margin-top:2rem;display:inline-flex">Start a Project →</a>
+      </div>
+      <div class="about-right">
+        <div class="about-card-grid">
+          <div class="about-metric"><span class="metric-num">50+</span><span class="metric-label">Projects Shipped</span></div>
+          <div class="about-metric"><span class="metric-num">30+</span><span class="metric-label">Happy Clients</span></div>
+          <div class="about-metric"><span class="metric-num">5+</span><span class="metric-label">Years of XP</span></div>
+          <div class="about-metric"><span class="metric-num">10+</span><span class="metric-label">Team Members</span></div>
+        </div>
+        <div class="tech-stack">
+          <div class="tech-label">Our Tech Stack</div>
+          <div class="tech-logos">
+            <div class="tech-pill">React</div>
+            <div class="tech-pill">Unity</div>
+            <div class="tech-pill">Python</div>
+            <div class="tech-pill">AWS</div>
+            <div class="tech-pill">Flutter</div>
+            <div class="tech-pill">Three.js</div>
+            <div class="tech-pill">Node.js</div>
+            <div class="tech-pill">Docker</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section section-dark" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Get In Touch</div>
+      <h2>Let's Build <span class="gradient-text">Together</span></h2>
+      <p>Have a project in mind? We'd love to hear about it.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div><strong>Email</strong><br/>hello@vrelabz.com</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div><strong>Location</strong><br/>Colombo, Sri Lanka</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">⏰</div>
+          <div><strong>Working Hours</strong><br/>Mon–Fri, 9AM–6PM</div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-btn">LinkedIn</a>
+          <a href="#" class="social-btn">GitHub</a>
+          <a href="#" class="social-btn">Twitter</a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required id="form-name"/>
+          <input type="email" placeholder="Your Email" required id="form-email"/>
+        </div>
+        <input type="text" placeholder="Project Type (VR, Web, AI…)" id="form-project"/>
+        <textarea placeholder="Tell us about your project…" rows="5" id="form-msg" required></textarea>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center">
+          Send Message <span>→</span>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <a href="#home" class="nav-logo">
+        <img src="img/logo.jpg" alt="VRE LABZ Logo" class="logo-img"/>
+      </a>
+      <p class="footer-tagline">Innovating tomorrow, today.</p>
+      <div class="footer-links">
+        <a href="#solutions">Solutions</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VRE LABZ. All rights reserved.</p>
+      <p>Built with ❤️ in Sri Lanka</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== CHATBOT ===== -->
+<div class="chatbot-wrapper" id="chatbot-wrapper">
+  <button class="chatbot-toggle" id="chatbot-toggle" aria-label="Open Chat">
+    <span class="chat-icon open-icon">💬</span>
+    <span class="chat-icon close-icon" style="display:none">✕</span>
+    <span class="chat-ping"></span>
+  </button>
+  <div class="chatbot-panel" id="chatbot-panel">
+    <div class="chatbot-header">
+      <div class="chatbot-avatar">🤖</div>
+      <div>
+        <div class="chatbot-name">VRE Assistant</div>
+        <div class="chatbot-status"><span class="status-dot"></span> Online</div>
+      </div>
+      <button class="chatbot-close" id="chatbot-close">✕</button>
+    </div>
+    <div class="chatbot-messages" id="chatbot-messages">
+      <div class="chat-msg bot">
+        <div class="msg-bubble">Hey! 👋 I'm VRE Assistant. Ask me for tips on ERP, EDMS, web development, or how we can help your project!</div>
+      </div>
+      <div class="chat-tips">
+        <div class="tip-label">Quick Tips:</div>
+        <button class="tip-btn" data-tip="erp">💻 ERP Tips</button>
+        <button class="tip-btn" data-tip="edms">📄 EDMS Tips</button>
+        <button class="tip-btn" data-tip="web">🌐 Web Tips</button>
+        <button class="tip-btn" data-tip="start">🚀 Start a Project</button>
+      </div>
+    </div>
+    <div class="chatbot-input-row">
+      <input type="text" class="chatbot-input" id="chatbot-input" placeholder="Ask me anything…"/>
+      <button class="chatbot-send" id="chatbot-send">➤</button>
+    </div>
+  </div>
+</div>
+
+<script src="solutions-modal.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
